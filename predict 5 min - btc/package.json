@@ -1,0 +1,25 @@
+{
+  "name": "arc-btc-5m-prediction-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arc BTC 5m Prediction Bot - beginner Web3 dApp using real Binance BTCUSDT data and Arc Testnet predictions.",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network arcTestnet",
+    "bot": "node scripts/bot.js",
+    "frontend:dev": "npm run dev --prefix frontend",
+    "frontend:build": "npm run build --prefix frontend",
+    "frontend:preview": "npm run preview --prefix frontend"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.7",
+    "hardhat": "^2.22.18"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4"
+  }
+}
